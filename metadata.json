@@ -1,0 +1,8 @@
+{
+  "name": "Nexus IT & Facility Management",
+  "description": "Unified platform for IT ticketing, conference hall booking, and travel desk management with advanced admin controls and analytics.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
